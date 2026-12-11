@@ -46,3 +46,10 @@ Output: `publish\Harmony.exe` (self-contained, no .NET install needed)
 - Keep volume low - these are meant to be felt, not consciously heard
 - Safe to leave running all day
 - No network access, no telemetry
+
+## Release and build dependencies
+
+- **Dependencies:** Windows, the .NET SDK with .NET Framework 4.8 targeting support, and .NET Framework 4.8 runtime on machines running the framework-dependent executable. The project has no third-party NuGet packages.
+- **Version:** update `<Version>` in `Harmony.csproj`.
+- **Build:** run `dotnet build Harmony.csproj -c Release`; the workflow collects `bin\Release\net48\Harmony.exe`.
+- **Publish manually:** authenticate `gh` with `gh auth login`, then run `gh release create v<VERSION> bin\Release\net48\Harmony.exe --title "Harmony <VERSION>" --generate-notes`; alternatively create the tag/release in GitHub and upload the executable. Pushing code does not build or publish a release.
