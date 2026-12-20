@@ -53,3 +53,7 @@ Output: `publish\Harmony.exe` (self-contained, no .NET install needed)
 - **Version:** update `<Version>` in `Harmony.csproj`.
 - **Build:** run `dotnet build Harmony.csproj -c Release`; the executable is `bin\Release\net48\Harmony.exe`.
 - **Publish manually:** authenticate `gh` with `gh auth login`, then run `gh release create v<VERSION> bin\Release\net48\Harmony.exe --title "Harmony <VERSION>" --generate-notes`; alternatively create the tag/release in GitHub and upload the executable. Pushing code does not build or publish a release.
+
+## Code signing policy
+
+Original project code is available under the [MIT license](LICENSE). Third-party components and artwork retain their own terms. See the [Code signing policy](SIGNING.md) for the proposed signing process, privacy information and removal instructions. No application has been submitted by this workflow. Existing downloads have not been signed through this workflow.
