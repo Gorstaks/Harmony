@@ -4,6 +4,21 @@ Harmony plays background tones alongside other audio on a Windows PC. Choose a p
 
 **The preset names describe the interface.** Names such as “Body Healing” and “Anti-Anxiety” do not establish any medical effect. This repository provides no clinical evidence of healing, pain relief, better sleep or improved concentration.
 
+## Install
+
+Download the latest version from [GitHub Releases](https://github.com/Gorstaks/Harmony/releases/latest), or install it with a package manager.
+
+```powershell
+# Scoop
+scoop bucket add gorstaks https://github.com/Gorstaks/scoop-bucket
+scoop install gorstaks/harmony
+
+# Chocolatey (administrator PowerShell)
+choco install gorstaks-harmony
+```
+
+Update with `scoop update gorstaks/harmony` or `choco upgrade gorstaks-harmony`.
+
 ## Listening and building
 
 1. Run `Harmony.exe`, select a preset and start with the volume low.
