@@ -6,18 +6,34 @@ Harmony plays background tones alongside other audio on a Windows PC. Choose a p
 
 ## Install
 
-Download the latest version from [GitHub Releases](https://github.com/Gorstaks/Harmony/releases/latest), or install it with a package manager.
+Download the latest version from [GitHub Releases](https://github.com/Gorstaks/Harmony/releases/latest).
+
+Choose one installation method in PowerShell. Add the Gorstaks bucket once per Windows account, then run the install command.
+
+**WinGet**
 
 ```powershell
-# Scoop
+winget install --id Gorstaks.Harmony --exact --source winget
+```
+
+**Scoop**
+
+```powershell
 scoop bucket add gorstaks https://github.com/Gorstaks/scoop-bucket
 scoop install gorstaks/harmony
+```
 
-# Chocolatey (administrator PowerShell)
+**Chocolatey** (administrator PowerShell)
+
+```powershell
 choco install gorstaks-harmony
 ```
 
-Update with `scoop update gorstaks/harmony` or `choco upgrade gorstaks-harmony`.
+Use the same manager for updates.
+
+- `winget upgrade --id Gorstaks.Harmony --exact --source winget`
+- `scoop update gorstaks/harmony`
+- `choco upgrade gorstaks-harmony`
 
 ## Listening and building
 
